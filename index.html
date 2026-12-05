@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#241820">
+
+    <title>Wanderson & Lara — Nossa História</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="music-player">
+    <audio id="musica" loop>
+        <source src="te_vivo_a_partir_de_19s.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicButton" onclick="toggleMusic()">
+        ♡ Tocar nossa música
+    </button>
+</div>
+
+<main>
+    <header>
+        <div class="eyebrow">um amor, uma história</div>
+
+        <h1>
+            Wanderson <span style="color:var(--gold)">&</span> Lara
+        </h1>
+
+        <div class="subtitle">Desde 25 de julho de 2026</div>
+    </header>
+
+    <section class="photo">
+    <img src="WhatsApp Image 2026-12-05 at 11.08.11.jpeg" alt="Wanderson e Lara">
+</section>
+
+    <h2>O tempo ao seu lado</h2>
+
+    <section class="counter">
+        <div class="unit">
+            <span class="num" id="days">0</span>
+            <span>DIAS</span>
+        </div>
+
+        <div class="unit">
+            <span class="num" id="hours">00</span>
+            <span>HORAS</span>
+        </div>
+
+        <div class="unit">
+            <span class="num" id="minutes">00</span>
+            <span>MINUTOS</span>
+        </div>
+
+        <div class="unit">
+            <span class="num" id="seconds">00</span>
+            <span>SEGUNDOS</span>
+        </div>
+    </section>
+
+    <div class="months" id="months">
+        Calculando cada instante…
+    </div>
+
+    <section class="message">
+        “Se algum dia você esquecer o quanto é especial para mim,
+        volte aqui.<br>
+
+        <em>
+            Cada segundo desse contador é mais um segundo de
+            felicidade por ter você na minha vida.
+        </em>”
+    </section>
+
+    <footer>
+        FEITO COM AMOR · WANDERSON
+    </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
