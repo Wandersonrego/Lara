@@ -415,3 +415,75 @@ footer {
         transition-duration: 0.01ms !important;
     }
 }
+
+
+
+/* CORREÇÃO DE CORES PARA IPHONE E SAFARI */
+
+html {
+    -webkit-text-size-adjust: 100%;
+    color-scheme: dark;
+}
+
+body {
+    background-color: #211720;
+    background-image:
+        radial-gradient(ellipse at top, #432536 0%, #211720 55%, #151116 100%);
+    background-attachment: scroll;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Corrige os cartões do contador */
+
+.unit {
+    background: #30222c;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+
+/* Corrige a mensagem */
+
+.message {
+    background: #2b1e27;
+}
+
+/* Corrige a foto */
+
+.photo {
+    background: #211820;
+    isolation: isolate;
+}
+
+.photo img {
+    opacity: 1;
+    filter: none;
+    -webkit-filter: none;
+}
+
+/* Corrige o botão da música */
+
+.music-player button {
+    background: #382735;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+/* Evita alterações de cor nos campos e controles */
+
+button {
+    color: inherit;
+}
+
+/* Mantém as cores no Safari */
+
+@supports (-webkit-touch-callout: none) {
+    body {
+        background-color: #211720;
+    }
+
+    .unit,
+    .message {
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+    }
+}
